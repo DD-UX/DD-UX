@@ -10,7 +10,7 @@ This profile is a small branch of Yggdrasil, the world tree. Each piece of work 
   role="Product Design Engineer"
   experience={17}
   craft={["design systems", "product interfaces", "accessibility", "motion"]}
-  stack={["React", "TypeScript", "Next.js", "Storybook", "Tailwind CSS"]}
+  stack={["React", "TypeScript", "Next.js", "Storybook", "Tailwind CSS", "Turborepo"]}
   ai="I decide, AI accelerates"
   based="Ciudad de la Costa, Uruguay"
 />
