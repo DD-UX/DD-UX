@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270" role="img" aria-label="Karma Plus: People log good deeds they did or witnessed, and together they fill an anonymous heatmap. Web and mobile share one design system.">
+  <defs>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="1.5" dy="2.5" stdDeviation="2" flood-color="#3b2a1a" flood-opacity="0.22"/></filter>
+    <style>
+      .kicker { font: 700 11px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.6px; fill: #8a5a3c; }
+      .title { font: 700 30px Georgia, 'Times New Roman', serif; fill: #2a2118; }
+      .body { font: 400 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4a3d30; }
+      .chip { font: 600 12px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5a4a3a; }
+      .note { fill: #b5482a; }
+      .corner { animation: lift 5s ease-in-out infinite alternate; transform-origin: 520px 30px; }
+      @keyframes lift { from { transform: rotate(0deg); } to { transform: rotate(-4deg); } }
+      @media (prefers-reduced-motion: reduce) { .corner { animation: none; } }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="552" height="262" rx="14" fill="#fbf7f0" stroke="#e4d6c2" filter="url(#s)"/>
+  <g class="corner" filter="url(#s)">
+    <path d="M456 4 H542 Q556 4 556 18 V84 Q524 80 498 58 Q472 34 456 4 Z" fill="#d4a017"/>
+  </g>
+  <text x="32" y="44" class="kicker">FOUNDER · PRODUCT, DESIGN AND ENGINEERING</text>
+  <text x="32" y="82" class="title">Karma Plus</text>
+  <text x="32" y="118" class="body">People log good deeds they did or witnessed, and</text><text x="32" y="140" class="body">together they fill an anonymous heatmap. Web and</text><text x="32" y="162" class="body">mobile share one design system.</text>
+  <rect x="32" y="190" width="135" height="26" rx="13" fill="#efe5d6" stroke="#dccbb2"/><text x="99.5" y="207.5" text-anchor="middle" class="chip">Design thinking</text><rect x="175" y="190" width="75" height="26" rx="13" fill="#efe5d6" stroke="#dccbb2"/><text x="212.5" y="207.5" text-anchor="middle" class="chip">Next.js</text><rect x="258" y="190" width="53" height="26" rx="13" fill="#efe5d6" stroke="#dccbb2"/><text x="284.5" y="207.5" text-anchor="middle" class="chip">Expo</text><rect x="319" y="190" width="83" height="26" rx="13" fill="#efe5d6" stroke="#dccbb2"/><text x="360.5" y="207.5" text-anchor="middle" class="chip">Supabase</text><rect x="410" y="190" width="98" height="26" rx="13" fill="#efe5d6" stroke="#dccbb2"/><text x="459" y="207.5" text-anchor="middle" class="chip">Claude API</text>
+</svg>
