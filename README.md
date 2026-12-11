@@ -37,4 +37,8 @@ This profile is a small branch of Yggdrasil, the world tree. Each piece of work 
 
 Climb the whole tree at [diegodiaz.dev/tree](https://www.diegodiaz.dev/tree). Prefer something plainer? See the [classic site](https://www.diegodiaz.dev).
 
-[LinkedIn](https://www.linkedin.com/in/diegodiazweb/) · [Toptal](https://www.toptal.com/developers/resume/diego-diaz) · Open to frontend and product design engineering roles.
+#### Let’s build something people enjoy using
+
+If it runs in a browser or on a phone and needs to feel right, I’d like to hear about it.
+
+[Email me](mailto:diego@diegodiazweb.com) · [LinkedIn](https://www.linkedin.com/in/diegodiazweb/) · [Toptal](https://www.toptal.com/developers/resume/diego-diaz)
